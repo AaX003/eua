@@ -8,7 +8,7 @@ function Nav() {
     const [menuOpen, setMenuOpen] = useState(false);
     return (
         <div className="container">
-            <nav>
+            <nav className="main-nav">
                 <div className="nav-links">
                     <a href="#about">Features</a>
                     <a href="#subscriptions">Pricing</a>

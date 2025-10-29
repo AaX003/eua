@@ -15,34 +15,42 @@
 
 /* container */
 .container__newsletter {
-  position: relative;
-  isolation: isolate;
-  color: var(--ink-300);
-  padding: clamp(3rem, 6vw, 5rem) 1.25rem 6rem;
-  background:
-    radial-gradient(900px 500px at 12% -12%, rgba(101,226,255,0.10), transparent 60%),
-    radial-gradient(700px 480px at 95% -20%, rgba(164,122,255,0.12), transparent 55%),
-    linear-gradient(180deg, var(--navy-800), var(--navy-900));
-  text-align: center;
+    border-top: 1px dashed var(--glow-blue);
+    position: relative;
+    isolation: isolate;
+    color: var(--ink-300);
+    padding: clamp(3rem, 6vw, 5rem) 1.25rem 6rem;
+    background:
+        radial-gradient(900px 500px at 12% -12%, rgba(101,226,255,0.10), transparent 60%),
+        radial-gradient(700px 480px at 95% -20%, rgba(164,122,255,0.12), transparent 55%),
+        linear-gradient(180deg, var(--navy-800), var(--navy-900));
+    text-align: center;
 }
 
 /* hero section */
 .hero__newsletter {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: clamp(1.25rem, 3vw, 2rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-self: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: clamp(1.25rem, 3vw, 2rem);
 }
 
 .newsletter-label {
-  display: inline-block;
-  font-size: 0.85rem;
-  letter-spacing: 0.3px;
-  color: var(--ink-500);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid var(--stroke);
-  border-radius: 999px;
-  padding: 0.35rem 0.8rem;
-  margin-bottom: 0.8rem;
+    place-self: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 200px;
+    font-size: 0.85rem;
+    letter-spacing: 0.3px;
+    color: var(--ink-500);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--stroke);
+    border-radius: 999px;
+    padding: 0.35rem 0.8rem;
+    margin-bottom: 0.8rem;
 }
 
 .title__newsletter {
@@ -163,6 +171,10 @@
 }
 
 /* icons */
+.stat-svg__newsletter :where(svg) {
+    height: 16px;
+    color: var(--ink-500);
+}
 .subscribe-btn svg,
 .schedule-a-demo-btn svg {
   width: 18px;
@@ -171,10 +183,12 @@
 }
 
 /* responsiveness */
+
 @media (max-width: 640px) {
   .stats__newsletter {
-    flex-direction: column;
+    display: flex;
     align-items: center;
+    place-self: center;
     gap: 0.6rem;
   }
 
@@ -183,14 +197,9 @@
     padding: 0;
   }
 
-  .input-container {
-    flex-direction: column;
-    align-items: center;
-  }
-
   #nl-email {
     width: 100%;
-    max-width: 320px;
+    max-width: 200px;
   }
 
   .subscribe-btn,

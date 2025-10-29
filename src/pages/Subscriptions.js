@@ -50,13 +50,12 @@ function Subscriptions() {
 
   return (
     <div className="container__subscriptions" id="subscriptions">
-        <div className="pattern"></div>
       <section className="hero__subscriptions">
         <header className="title__hero">
           <h3 className="subs__title">
-                Choose a Plan That
+                Your Plan,
                 <span className="accent">
-                    Suits You
+                    Your Gains
                 </span>
           </h3>
           <p className="subs__subtitle">
@@ -72,7 +71,10 @@ function Subscriptions() {
             <article key={t} className={`subscription-card ${tier.banner ? "is-popular" : ""}`}>
               {tier.banner && <span className="banner" aria-label={tier.banner}>{tier.banner}</span>}
 
-              <span className="card-icon" aria-label="Card Icon" data-type={tier.icon}>{tier.icon}</span>
+              <div className="card-icon-wrapper">
+                 <span className="card-icon" aria-label="Card Icon" data-type={tier.icon}>{tier.icon}</span>
+              </div>
+             
               <small className="card-label">{tier.label}</small>
               <h2 className="card-price">{tier.price}</h2>
               <small className="card-hint">{tier.hint}</small>

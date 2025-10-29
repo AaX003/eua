@@ -1,19 +1,18 @@
 /* ===== Nav ===== */
 .container {
-  position: sticky;
+  position:sticky;
   top: 0;
-  left: 0;
   width: 100%;
-  z-index: 999;
+  z-index: 100;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  background: rgba(6, 10, 24, 0.925); /* translucent navy glass */
+  background: rgba(6, 10, 24, 0.925); 
   border-bottom: 1px solid rgba(100, 150, 255, 0.12);
   box-shadow: 0 2px 12px rgba(0, 0, 30, 0.4);
 }
 
 /* ===== MAIN NAV ===== */
-nav {
+.main-nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -77,7 +76,7 @@ nav {
 /* ===== SUPPLEMENTARY LINKS DROPDOWN ===== */
 .supple-links {
   position: absolute;
-  left: 50%;
+  left: 0;
   top: 100%;
   display: none;
   background: rgba(6, 12, 31, 0.93);
@@ -111,23 +110,9 @@ nav {
   color: white;
   font-weight: 600;
   padding: .45rem;
-  padding-right: 2%;
+  transform: translateX(-20px);
   font-size: 1.3rem;
   transition: color 0.25s ease;
-}
-
-.supple-links a::after {
-  content: "";
-  opacity: 0;
-  transform: translateX(-4px);
-  transition: opacity 0.25s ease, transform 0.25s ease;
-}
-
-.supple-links a:hover::after {
-  content: "▶︎";
-  opacity: 1;
-  transform: translateX(4px);
-  margin-left: 16px; 
 }
 
 .supple-links a:hover {
@@ -135,13 +120,14 @@ nav {
 }
 
 .register-btn {
+  transform: translateX(-20px);
   padding: .55rem 1.2rem;
   color: white;
   font-weight: 600;
   border: none;
   border-radius: 5px; 
   width: 100%;
-  max-width: 300px;
+  max-width: 200px;
   background: #a47aff;
   box-shadow: inset 0px 5px 10px #5528b6;
   transition: box-shadow 0.1s ease-in-out;

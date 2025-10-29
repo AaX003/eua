@@ -27,13 +27,6 @@
 .hero__reviews {
   max-width: 1100px;
   margin: 0 auto;
-  padding: clamp(1rem, 2.5vw, 2rem);
-  border: 1px solid var(--stroke);
-  border-radius: 18px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
-  backdrop-filter: blur(10px) saturate(140%);
-  -webkit-backdrop-filter: blur(10px) saturate(140%);
-  box-shadow: var(--shadow-lg);
   text-align: center;
 }
 
@@ -41,6 +34,7 @@
   font-size: clamp(1.6rem, 4.2vw, 3rem);
   line-height: 1.1;
   margin: 0 0 .4rem 0;
+  
 }
 
 .subtitle__reviews {
@@ -103,10 +97,10 @@
   transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
 }
 
+
 .review-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(141,176,255,0.35);
-  box-shadow: 0 18px 42px rgba(90,139,255,0.30);
+    border-color: rgba(141,176,255,0.35);
+    box-shadow: 0 18px 42px rgba(90,139,255,0.30);
 }
 
 /* rating stars */
@@ -118,7 +112,7 @@
 }
 .review-rating :where(svg) {
   width: 18px; height: 18px;
-  color: #ffd166; /* warm star */
+  color: #ffd166; 
   filter: drop-shadow(0 0 8px rgba(255, 209, 102, 0.45));
 }
 

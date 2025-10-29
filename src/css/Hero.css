@@ -54,7 +54,7 @@
 }
 
 
-/* ====== FOREGROUND HERO ====== */
+/* ====== FOREGROUND ====== */
 .hero__section {
   position: relative;
   z-index: 1;
@@ -94,8 +94,8 @@
 }
 
 .subtitle {
-  place-self: center;
-  width: 75%;
+  text-align: center;
+  flex-wrap: wrap;
   color: var(--ink-500);
   font-size: clamp(1rem, 1.6vw, 1.125rem);
   line-height: 1.65;

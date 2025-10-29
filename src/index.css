@@ -1,4 +1,4 @@
-html { scroll-behavior: smooth;}
+html { scroll-behavior: smooth; overflow-x: hidden; height: 100%;}
 
 body {
   margin: 0;

@@ -2,10 +2,12 @@ import '../css/Newsletter.css';
 
 // SVGS
 import { Send } from 'lucide-react';
+import { Check } from 'lucide-react';
 
 function Newsletter() {
   return (
     <div className="container__newsletter">
+        <div className="pattern"></div>
       <section className="hero__newsletter">
         <span className="newsletter-label">
             Start Your Free Trial Today
@@ -24,12 +26,21 @@ function Newsletter() {
         </main>
         <ul className="stats__newsletter">
           <li className="stat__newsletter">
+            <span className="stat-svg__newsletter">
+                <Check /> 
+            </span>
             No credit card required
           </li>
           <li className="stat__newsletter">
-            14-day free trial
+            <span className="stat-svg__newsletter">
+                <Check /> 
+            </span>
+             14-day free trial
           </li>
           <li className="stat__newsletter">
+            <span className="stat-svg__newsletter">
+                <Check /> 
+            </span>
             Cancel anytime
           </li>
         </ul>
@@ -40,7 +51,6 @@ function Newsletter() {
           type="email"
           placeholder="Enter your email address"
           required
-          autoComplete
         />
         <a 
           type="button"

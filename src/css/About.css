@@ -37,6 +37,10 @@
 }
 
 /* hero */
+.hero__about {
+    display: flex; justify-content: center;
+    place-self: center;
+}
 .title__about {
   font-size: clamp(1.6rem, 4.2vw, 3rem);
   line-height: 1.1;
@@ -46,9 +50,10 @@
 }
 
 .subtitle__about {
-  margin: .5rem 0 0;
-  color: var(--ink-500);
-  line-height: 1.65;
+    text-align: center;
+    margin: .5rem 0 0;
+    color: var(--ink-500);
+    line-height: 1.65;
 }
 
 /* accent gradient text */

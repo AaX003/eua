@@ -54,23 +54,18 @@ function Footer() {
               <li className="nav-link"><a href="#!">Status</a></li>
               <li className="nav-link"><a href="#!">Security</a></li>
             </ul>
-
-
-            <ul className="legal-links">
-              <li className="nav-links-title"><h3 className="nav-link-title">Legal</h3></li>
-              <li className="nav-link"><a href="#!">Privacy Policy</a></li>
-              <li className="nav-link"><a href="#!">Terms of Service</a></li>
-              <li className="nav-link"><a href="#!">Cookie Policy</a></li>
-            </ul>
-
-            <figure className="hint-container">
-              <figcaption>
-                HIPAA Certified | SOC 2 Certified | GDPR Compilant
-              </figcaption>
-            </figure>
           </nav>
           <div className="footer-divider" aria-hidden="true" />
+           <figure className="hint-container">
+              <figcaption>
+                <small>HIPAA Certified | SOC 2 Certified</small>
+              </figcaption>
+            </figure>
           <div className="add-content">
+            <small className="tos">
+               Privacy Policy &bull; Terms of Service &bull; Cookie Policy
+            </small> 
+            <br />
             <small className="rights-reserved-msg">© 2025 EUA. All rights reserved.</small>
           </div>
         </div>
